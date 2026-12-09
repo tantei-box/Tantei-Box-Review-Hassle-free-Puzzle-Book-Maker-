@@ -5,7 +5,7 @@ Tantei Box is browser-based software for making mystery word search books. Unlik
 
 The software is made for people who publish puzzle books on Amazon KDP, Etsy and Gumroad. Launch is scheduled for December 15, 2026, and the front-end version starts at [$19, confirm current price].
 
-[See the current details at tanteiboxreview.com →](tanteiboxreview.com)
+[See the current details at tanteiboxreview.com →](www.tanteiboxreview.com)
 
 Why mystery word searches are an interesting niche
 
@@ -66,7 +66,7 @@ Listing & Promo Studio: Amazon keywords, listing copy and promo images
 
 The launch window is listed as December 15 to December 18, 2026. [Confirm dates on the official page.]
 
-🎁 [Get the details and claim the bonuses at tanteiboxreview.com →](tanteiboxreview.com)
+🎁 [Get the details and claim the bonuses at tanteiboxreview.com →](www.tanteiboxreview.com)
 
 How to publish your first book with Tantei Box
 
@@ -85,7 +85,7 @@ Tantei Box looks worth a serious look if you want a faster way to make mystery w
 
 If the idea appeals to you, check the current price, refund terms and bonuses before you decide.
 
-👉 [Visit tanteiboxreview.com for the full review, pricing and bonus details](tanteiboxreview.com)
+👉 [Visit tanteiboxreview.com for the full review, pricing and bonus details](www.tanteiboxreview.com)
 
 Frequently asked questions
 
@@ -97,4 +97,4 @@ Can I sell what I make? The creators say the pages and books you make are yours 
 
 Will this guarantee sales? No. Results vary.
 
-[Start here: tanteiboxreview.com →](tanteiboxreview.com)
+[Start here: tanteiboxreview.com →](www.tanteiboxreview.com)
