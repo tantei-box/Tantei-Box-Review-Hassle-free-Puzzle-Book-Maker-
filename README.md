@@ -1,11 +1,11 @@
 # Tantei-Box-Review-Hassle-free-Puzzle-Book-Maker-
 What is Tantei Box?
 
-[Tantei Box](www.tanteiboxreview.com)is browser-based software for making mystery word search books. Unlike a plain word search, each puzzle has a list of names with one extra name that is not hidden in the grid. Solvers find every other name, and the one left over is the answer. Put dozens of these together and you get a casebook where every page is a small mystery.
+[Tantei Box](https://www.tanteiboxreview.com)is browser-based software for making mystery word search books. Unlike a plain word search, each puzzle has a list of names with one extra name that is not hidden in the grid. Solvers find every other name, and the one left over is the answer. Put dozens of these together and you get a casebook where every page is a small mystery.
 
 The software is made for people who publish puzzle books on Amazon KDP, Etsy and Gumroad. Launch is scheduled for December 15, 2026, and the front-end version starts at [$19, confirm current price].
 
-[See the current details](www.tanteiboxreview.com)
+[See the current details](https://www.tanteiboxreview.com)
 
 Why mystery word searches are an interesting niche
 
@@ -35,7 +35,7 @@ TANTEI BOX PRO Numbers, dates, phone numbers, times, coordinates, lottery ticket
 TANTEI BOX PREMIUM Hexagon grids, floor plan alibis, story-driven cases, Found Twice, One-Word search, card hands, coded names, symbols and colors
 Boku Digi Turns a PDF book into a linked digital edition for TPT, Etsy and Gumroad
 
-Prices: [confirm on the sales page Also confirm whether PREMIUM includes everything in PRO](www.tanteiboxreview.com)
+Prices: [confirm on the sales page Also confirm whether PREMIUM includes everything in PRO](https://www.tanteiboxreview.com)
 
 My advice is to start with the front end, publish a first book, and upgrade only when a specific feature solves a specific problem. Compare the options at tanteiboxreview.com →
 
@@ -67,7 +67,7 @@ Listing & Promo Studio: Amazon keywords, listing copy and promo images
 The launch window is listed as December 15 to December 18, 2026. [Confirm dates on the official page.]
 
 🎁 [Get the details and claim the bonuses]
-(www.tanteiboxreview.com)
+(https://www.tanteiboxreview.com)
 How to publish your first book with Tantei Box
 
 A simple workflow looks like this:
@@ -85,7 +85,7 @@ Tantei Box looks worth a serious look if you want a faster way to make mystery w
 
 If the idea appeals to you, check the current price, refund terms and bonuses before you decide.
 
-👉 [Visit tanteiboxreview.com for the full review, pricing and bonus details](www.tanteiboxreview.com)
+👉 [Visit tanteiboxreview.com for the full review, pricing and bonus details](https://www.tanteiboxreview.com)
 
 Frequently asked questions
 
@@ -97,4 +97,4 @@ Can I sell what I make? The creators say the pages and books you make are yours 
 
 Will this guarantee sales? No. Results vary.
 
-[Start here](www.tanteiboxreview.com)
+[Start here](https://www.tanteiboxreview.com)
