@@ -1,7 +1,7 @@
 # Tantei-Box-Review-Hassle-free-Puzzle-Book-Maker-
 What is Tantei Box?
 
-[Tantei Box](https://www.tanteiboxreview.com)is browser-based software for making mystery word search books. Unlike a plain word search, each puzzle has a list of names with one extra name that is not hidden in the grid. Solvers find every other name, and the one left over is the answer. Put dozens of these together and you get a casebook where every page is a small mystery.
+[Tantei Box](https://www.tanteiboxreview.com) is browser-based software for making mystery word search books. Unlike a plain word search, each puzzle has a list of names with one extra name that is not hidden in the grid. Solvers find every other name, and the one left over is the answer. Put dozens of these together and you get a casebook where every page is a small mystery.
 
 The software is made for people who publish puzzle books on Amazon KDP, Etsy and Gumroad. Launch is scheduled for December 15, 2026, and the front-end version starts at [$19, confirm current price].
 
@@ -78,14 +78,14 @@ Build the puzzles and answer keys. Generate your set and spot-check a few by han
 Export at your KDP trim size and preview the PDF.
 Make the cover. A paperback needs a front, spine and back.
 Write the listing: title, subtitle, description and keywords.
-Upload and publish on KDP. [Check KDP's current content guidelines for puzzle books first.]
+Upload and publish on KDP. [Check KDP's current content guidelines for puzzle books first](https://www.tanteiboxreview.com)
 My verdict
 
 Tantei Box looks worth a serious look if you want a faster way to make mystery word search books and you are ready to do the publishing work yourself. The four formats, bulk building and automatic answer keys address the slowest part of the process. The limits are real: it is a new product, refunds may be restricted, and no software guarantees sales.
 
 If the idea appeals to you, check the current price, refund terms and bonuses before you decide.
 
-👉 [Visit tanteiboxreview.com for the full review, pricing and bonus details](https://www.tanteiboxreview.com)
+👉 [Read for the full review, pricing and bonus details](https://www.tanteiboxreview.com)
 
 Frequently asked questions
 
